@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/riccollini-zonas/static/css/main.e6c13ad2.css",
+    "main.js": "/riccollini-zonas/static/js/main.eb72088d.js",
+    "static/js/453.2c28584d.chunk.js": "/riccollini-zonas/static/js/453.2c28584d.chunk.js",
+    "index.html": "/riccollini-zonas/index.html",
+    "main.e6c13ad2.css.map": "/riccollini-zonas/static/css/main.e6c13ad2.css.map",
+    "main.eb72088d.js.map": "/riccollini-zonas/static/js/main.eb72088d.js.map",
+    "453.2c28584d.chunk.js.map": "/riccollini-zonas/static/js/453.2c28584d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.eb72088d.js"
+  ]
+}
